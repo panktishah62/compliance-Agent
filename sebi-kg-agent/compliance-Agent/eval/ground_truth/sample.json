@@ -1,0 +1,14 @@
+{
+  "_comment": "Sample ground truth. Replace with annotated references for your target circular.",
+  "source_circular": "SEBI/HO/DDHS/DDHS-RAC/P/CIR/2023/0175",
+  "expected_references": [
+    {"ref_id": "SEBI/HO/DDHS/DDHS-RAC/P/CIR/2022/0007", "title": "SEBI Circular on Social Stock Exchange dated January 19, 2022", "type": "circular", "relationship": "amends"},
+    {"ref_id": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018", "title": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018", "type": "regulation", "relationship": "references"},
+    {"ref_id": "Securities and Exchange Board of India Act, 1992", "title": "Securities and Exchange Board of India Act, 1992", "type": "act", "relationship": "pursuant_to"},
+    {"ref_id": "Securities Contracts (Regulation) Act, 1956", "title": "Securities Contracts (Regulation) Act, 1956", "type": "act", "relationship": "pursuant_to"},
+    {"ref_id": "Depositories Act, 1996", "title": "Depositories Act, 1996", "type": "act", "relationship": "pursuant_to"},
+    {"ref_id": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015", "title": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015", "type": "regulation", "relationship": "references"},
+    {"ref_id": "CIR/CFD/CMD/16/2015", "title": "SEBI Circular on Business Responsibility Report", "type": "circular", "relationship": "references"},
+    {"ref_id": "SEBI/HO/CFD/CMD-2/P/CIR/2021/562", "title": "SEBI Circular on Business Responsibility and Sustainability Report", "type": "circular", "relationship": "supersedes"}
+  ]
+}

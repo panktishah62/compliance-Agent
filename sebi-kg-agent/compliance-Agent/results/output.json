@@ -1,0 +1,274 @@
+{
+  "source": "circular2",
+  "pdf_path": "circular2.pdf",
+  "method": "full",
+  "analysed_at": "2026-04-08T04:49:06.183519Z",
+  "total_pages": 2,
+  "references": [
+    {
+      "ref_id": "Master Circular for compliance with the provisions of the SEBI",
+      "title": "Master Circular dated July 11, 2023 for compliance with the provisions of the SEBI",
+      "type": "master_circular",
+      "pages": [
+        1
+      ],
+      "relationship": "references",
+      "context": "changes All registered Depositories Madam / Sir, Subject: Relaxation from the applicability of SEBI Master Circular for compliance with the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 on non-compliance with the Minim | Regulations, 2015 on non-compliance with the Minimum Public Shareholding (MPS) requirements 1. SEBI Master Circular dated July 11, 2023 for compliance with the provisions of the SEBI (Listing Obligations and Disclosure Requirements...",
+      "source": "regex",
+      "confidence": 1.0
+    },
+    {
+      "ref_id": "Master Circular for listed entities whose due date for compliance with MPS requirements falls durin",
+      "title": "Master Circular for listed entities whose due date for compliance with MPS requirements falls durin",
+      "type": "master_circular",
+      "pages": [
+        1
+      ],
+      "relationship": "pursuant_to",
+      "context": "has been decided to grant one-time relaxation from the applicability of penal provisions under the Master Circular for listed entities whose due date for compliance with MPS requirements falls during the period from April 1, 2026 to September 30, 2026. Accordingly, recognised stock exchanges and d",
+      "source": "regex",
+      "confidence": 1.0
+    },
+    {
+      "ref_id": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "title": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "type": "regulation",
+      "pages": [
+        1
+      ],
+      "relationship": "references",
+      "context": "Relaxation from the applicability of SEBI Master Circular for compliance with the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 on non-compliance with the Minimum Public Shareholding (MPS) requirements 1. SEBI Master Circular d",
+      "source": "regex",
+      "confidence": 1.0
+    },
+    {
+      "ref_id": "the Securities and Exchange Board of India Act, 1992",
+      "title": "the Securities and Exchange Board of India Act, 1992",
+      "type": "act",
+      "pages": [
+        2
+      ],
+      "relationship": "pursuant_to",
+      "context": "ary. 6. This Circular is issued in exercise of powers conferred under Section 11 and Section 11A of the Securities and Exchange Board of India Act, 1992 to protect the interests of investors in securities and to promote the development of, and to regul",
+      "source": "regex",
+      "confidence": 1.0
+    }
+  ],
+  "stats": {
+    "total": 4,
+    "by_type": {
+      "master_circular": 2,
+      "regulation": 1,
+      "act": 1
+    },
+    "by_relationship": {
+      "references": 2,
+      "pursuant_to": 2
+    },
+    "by_source": {
+      "regex": 4
+    }
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "circular2",
+        "label": "circular2",
+        "node_type": "source",
+        "color": "#2C3E50"
+      },
+      {
+        "id": "Master Circular for compliance with the provisions of the SEBI",
+        "label": "Master Circular dated July 11, 2023 for compliance with the \u2026",
+        "node_type": "master_circular",
+        "color": "#1ABC9C",
+        "pages": [
+          1
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "Master Circular for listed entities whose due date for compliance with MPS requirements falls durin",
+        "label": "Master Circular for listed entities whose due date for compl\u2026",
+        "node_type": "master_circular",
+        "color": "#1ABC9C",
+        "pages": [
+          1
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+        "label": "SEBI (Listing Obligations and Disclosure Requirements) Regul\u2026",
+        "node_type": "regulation",
+        "color": "#27AE60",
+        "pages": [
+          1
+        ],
+        "confidence": 1.0
+      },
+      {
+        "id": "the Securities and Exchange Board of India Act, 1992",
+        "label": "the Securities and Exchange Board of India Act, 1992",
+        "node_type": "act",
+        "color": "#E74C3C",
+        "pages": [
+          2
+        ],
+        "confidence": 1.0
+      }
+    ],
+    "edges": [
+      {
+        "source": "circular2",
+        "target": "Master Circular for compliance with the provisions of the SEBI",
+        "relationship": "references",
+        "pages": [
+          1
+        ],
+        "context": "changes All registered Depositories Madam / Sir, Subject: Relaxation from the applicability of SEBI Master Circular for compliance with the provisions",
+        "color": "#95A5A6",
+        "style": "solid",
+        "width": 1.0
+      },
+      {
+        "source": "circular2",
+        "target": "Master Circular for listed entities whose due date for compliance with MPS requirements falls durin",
+        "relationship": "pursuant_to",
+        "pages": [
+          1
+        ],
+        "context": "has been decided to grant one-time relaxation from the applicability of penal provisions under the Master Circular for listed entities whose due date ",
+        "color": "#9B59B6",
+        "style": "dotted",
+        "width": 1.5
+      },
+      {
+        "source": "circular2",
+        "target": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+        "relationship": "references",
+        "pages": [
+          1
+        ],
+        "context": "Relaxation from the applicability of SEBI Master Circular for compliance with the provisions of the SEBI (Listing Obligations and Disclosure Requireme",
+        "color": "#95A5A6",
+        "style": "solid",
+        "width": 1.0
+      },
+      {
+        "source": "circular2",
+        "target": "the Securities and Exchange Board of India Act, 1992",
+        "relationship": "pursuant_to",
+        "pages": [
+          2
+        ],
+        "context": "ary. 6. This Circular is issued in exercise of powers conferred under Section 11 and Section 11A of the Securities and Exchange Board of India Act, 19",
+        "color": "#9B59B6",
+        "style": "dotted",
+        "width": 1.5
+      }
+    ],
+    "stats": {
+      "total_nodes": 5,
+      "total_edges": 4
+    }
+  },
+  "evaluation": {
+    "method": "full",
+    "num_references": 4,
+    "heuristic": {
+      "has_references": 1.0,
+      "field_completeness": 0.25,
+      "dedup_quality": 1.0,
+      "page_accuracy": 1.0,
+      "ref_id_format": 1.0,
+      "type_sanity": 1.0,
+      "snippet_quality": 1.0,
+      "overall": 0.85
+    }
+  },
+  "agent_trace": [
+    {
+      "step": "THINK",
+      "message": "Analysing 'circular2' for external document references.",
+      "ts": "04:48:44.378"
+    },
+    {
+      "step": "ACT",
+      "tool": "parse_pdf",
+      "message": "Extracting text from PDF\u2026",
+      "ts": "04:48:44.379"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "Extracted 2 pages.",
+      "ts": "04:48:44.448"
+    },
+    {
+      "step": "ACT",
+      "tool": "extract_regex",
+      "message": "Running pattern-based extraction\u2026",
+      "ts": "04:48:44.448"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "Regex found 5 references.",
+      "ts": "04:48:44.452"
+    },
+    {
+      "step": "THINK",
+      "message": "LLM pass captures natural-language references regex misses.",
+      "ts": "04:48:44.452"
+    },
+    {
+      "step": "ACT",
+      "tool": "extract_llm",
+      "message": "Running Gemini extraction (chunked)\u2026",
+      "ts": "04:48:44.452"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "LLM found 0 references.",
+      "ts": "04:48:57.126"
+    },
+    {
+      "step": "ACT",
+      "tool": "deduplicate",
+      "message": "Merging 5 raw references\u2026",
+      "ts": "04:48:57.128"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "4 unique references (removed 1 duplicates).",
+      "ts": "04:48:57.130"
+    },
+    {
+      "step": "ACT",
+      "tool": "build_graph",
+      "message": "Constructing knowledge graph\u2026",
+      "ts": "04:48:57.130"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "Graph: 5 nodes, 4 edges.",
+      "ts": "04:48:57.131"
+    },
+    {
+      "step": "ACT",
+      "tool": "evaluate",
+      "message": "Running self-evaluation\u2026",
+      "ts": "04:48:57.131"
+    },
+    {
+      "step": "OBSERVE",
+      "message": "Heuristic score: 85.00%",
+      "ts": "04:48:57.132"
+    },
+    {
+      "step": "ACT",
+      "tool": "build_graph",
+      "message": "Saving graph \u2192 results/graph.png",
+      "ts": "04:48:57.132"
+    }
+  ]
+}
